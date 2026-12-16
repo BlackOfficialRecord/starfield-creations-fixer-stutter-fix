@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blackofficialrecord.github.io/starfield-creations-fixer-stutter-fix/sitemap.xml
